@@ -1,8 +1,8 @@
 #### Usage Examples
-* [lit-element]()
-* [standalone]()
-* [slotted table]()
-* [ajax]()
+* [lit-element](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage)
+* [standalone](https://github.com/paulmaclean/datatables.webcomponent/wiki/Standalone-Usage)
+* [slotted table](https://github.com/paulmaclean/datatables.webcomponent/wiki/Slotted-Table-Usage)
+* [ajax](https://github.com/paulmaclean/datatables.webcomponent/wiki/Ajax-Table-Usage)
 
 
 #### Properties
