@@ -1,9 +1,12 @@
 #### type `Function`
 
-Updates the table data from a subset derived from a search of all keys for a query string.
+Updates the table data from a subset derived from a search of all keys for a query string (case insensitive).
 
 #### Syntax
 
 ```typescript
-searchData(queryVal:string)
+searchData(queryVal:string): void
 ```
+
+#### Usage
+dataTable.searchData('foo')
