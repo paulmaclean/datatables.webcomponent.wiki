@@ -1,3 +1,5 @@
+[From Ajax example](https://unpkg.com/@p_mac/datatables.webcomponent@0.0.3/examples/ajax-table.html)
+
 ```typescript
 //index.ts
 import {DataTable, defineComponent} from "@p_mac/datatables.webcomponent"
