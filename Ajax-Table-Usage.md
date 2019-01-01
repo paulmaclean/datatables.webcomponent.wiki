@@ -1,8 +1,8 @@
 ```typescript
- //index.ts
-    import {DataTable, defineComponent} from "@p_mac/datatables.webcomponent"
-    //last parameter is the custom element namespace
-    defineComponent(DataTable.componentName, DataTable, 'example');  
+//index.ts
+import {DataTable, defineComponent} from "@p_mac/datatables.webcomponent"
+//last parameter is the custom element namespace
+defineComponent(DataTable.componentName, DataTable, 'example');  
 ```
 
 ```html
