@@ -16,6 +16,7 @@
 * [ajax]()
 
 #### Methods
+* [init()](https://github.com/paulmaclean/datatables.webcomponent/wiki/searchData())
 * [searchData()](https://github.com/paulmaclean/datatables.webcomponent/wiki/searchData())
 * [sortCol()](https://github.com/paulmaclean/datatables.webcomponent/wiki/sortCol())
 * [filterCol()](https://github.com/paulmaclean/datatables.webcomponent/wiki/filterCol())
