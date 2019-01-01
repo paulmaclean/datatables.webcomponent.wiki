@@ -1,4 +1,4 @@
-[lit-element example](https://unpkg.com/@p_mac/datatables.webcomponent@0.0.3/examples/app/index.html)
+[lit-element example](https://unpkg.com/@p_mac/datatables.webcomponent/examples/app/index.html)
 
 ```typescript
 //index.ts
