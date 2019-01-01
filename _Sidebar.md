@@ -8,8 +8,6 @@
 #### Properties
 * [Introduction](https://github.com/paulmaclean/datatables.webcomponent/wiki/Properties-Introduction)
 * [data](https://github.com/paulmaclean/datatables.webcomponent/wiki/data)
-* [headers]()
-* [rows]()
 * [summable]()
 * [filterable]()
 * [exportables]()
