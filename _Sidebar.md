@@ -1,3 +1,10 @@
+#### Usage Examples
+* [lit-element]()
+* [standalone]()
+* [slotted table]()
+* [ajax]()
+
+
 #### Properties
 * [data]()
 * [headers]()
