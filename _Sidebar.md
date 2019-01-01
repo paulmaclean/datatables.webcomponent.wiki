@@ -6,7 +6,7 @@
 
 
 #### Properties
-* [introduction](https://github.com/paulmaclean/datatables.webcomponent/wiki/Properties-Introduction)
+* [Introduction](https://github.com/paulmaclean/datatables.webcomponent/wiki/Properties-Introduction)
 * [data]()
 * [headers]()
 * [rows]()
