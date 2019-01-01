@@ -6,3 +6,16 @@
 * [filterable]()
 * [exportables]()
 * [ajax]()
+
+#### Methods
+* [searchData()]()
+* [sortCol()]()
+* [filterCol()]()
+* [nextPage()]()
+* [prevPage()]()
+* [changePage()]()
+* [getTotalPages()]()
+* [getTotalItems()]()
+* [getActiveData()]()
+* [getExportableData()]()
+* [reset()]()
