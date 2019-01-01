@@ -16,11 +16,11 @@
 * [ajax]()
 
 #### Methods
-* [init()](https://github.com/paulmaclean/datatables.webcomponent/wiki/searchData())
+* [init()](https://github.com/paulmaclean/datatables.webcomponent/wiki/init())
+* [updateData()](https://github.com/paulmaclean/datatables.webcomponent/wiki/refreshData())
 * [searchData()](https://github.com/paulmaclean/datatables.webcomponent/wiki/searchData())
 * [sortCol()](https://github.com/paulmaclean/datatables.webcomponent/wiki/sortCol())
 * [filterCol()](https://github.com/paulmaclean/datatables.webcomponent/wiki/filterCol())
-* [refreshData()](https://github.com/paulmaclean/datatables.webcomponent/wiki/refreshData())
 * [nextPage()](https://github.com/paulmaclean/datatables.webcomponent/wiki/nextPage())
 * [prevPage()](https://github.com/paulmaclean/datatables.webcomponent/wiki/prevPage())
 * [changePage()](https://github.com/paulmaclean/datatables.webcomponent/wiki/changePage())
