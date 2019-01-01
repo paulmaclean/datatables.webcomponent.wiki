@@ -1,3 +1,5 @@
+[Standalone script example](https://unpkg.com/@p_mac/datatables.webcomponent@0.0.3/examples/standalone.html)
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
