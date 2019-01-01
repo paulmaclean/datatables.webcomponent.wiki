@@ -14,6 +14,7 @@
 * [nextPage()]()
 * [prevPage()]()
 * [changePage()]()
+* [refreshData()]()
 * [setResultsPerPage()]()
 * [getTotalPages()]()
 * [getTotalItems()]()
