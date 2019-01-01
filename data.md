@@ -1,5 +1,5 @@
 ### `data`
-#### Type: `{Array}`
+#### Type: `Array<any>`
 #### Default: `[]`
 
 The data property must be an array of objects all containing the same keys.
