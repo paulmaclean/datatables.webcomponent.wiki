@@ -1,3 +1,5 @@
+[Slotted table example](https://unpkg.com/@p_mac/datatables.webcomponent/examples/slotted-table.html)
+
 ```typescript
 //index.ts
 import {DataTable, defineComponent} from "@p_mac/datatables.webcomponent"
