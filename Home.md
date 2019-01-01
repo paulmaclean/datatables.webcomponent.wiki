@@ -25,4 +25,4 @@ datatables.webcomponent supplies a standalone script for quick usage in your app
 ```
 [See this example](https://unpkg.com/@p_mac/datatables.webcomponent/examples/standalone.html)
 
-Alternatively, you can choose to `npm install @p_mac/datatables.webcomponent --save` and take a look at the other usage options in this wiki. Currently, only [lit-element](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage) is officially supported, but examples for react and vue are coming soon.  
+Alternatively, you can choose to `npm install @p_mac/datatables.webcomponent --save` and take a look at the other usage options in this wiki. For frameworks, currently, only [lit-element](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage) is officially supported, but examples for react and vue are coming soon.  
