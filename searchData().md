@@ -9,4 +9,6 @@ searchData(queryVal:string): void
 ```
 
 #### Usage
+```typescript
 dataTable.searchData('foo')
+```
