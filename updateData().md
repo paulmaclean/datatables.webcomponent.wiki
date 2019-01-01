@@ -5,10 +5,10 @@ Updates the table data with the given data set. Dataset must be a uniform array 
 #### Syntax
 
 ```typescript
-refreshData(data: Array<any>, applyFilters = false, currentPage = 1): void
+updateData(data: Array<any>): void
 ```
 
 #### Usage
 ```typescript
-dataTable.refreshData([{'x' : 1, 'y' :1}, {'x' : 2, 'y' :2}])
+dataTable.updateData([{'x' : 1, 'y' :1}, {'x' : 2, 'y' :2}])
 ```
