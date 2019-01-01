@@ -78,6 +78,7 @@
 ```
 
 ```html
+   //index.html
    <!DOCTYPE html>
    <html lang="en">
      <head>
@@ -89,4 +90,59 @@
        <script src="dist/index.js"></script>
      </body>
    </html>
+```
+
+```javascript
+//webpack.config.js
+
+const path = require('path');
+const TerserPlugin = require('terser-webpack-plugin');
+const webpack = require('webpack');
+
+module.exports = {
+    entry:
+        {
+            "./datatables/dist/index": "./datatables/src/index.ts",
+        },
+    output: {
+        path: path.resolve(__dirname),
+        filename: '[name].js'
+    },
+    externals: {},
+
+    mode: 'production',
+    resolve: {
+        extensions: [".js", ".ts"]
+    },
+    mode: 'production',
+    devtool: 'source-map',
+
+    optimization: {
+        minimizer: [
+            new TerserPlugin({
+                parallel: true,
+                sourceMap: true,
+                terserOptions: {
+                    ecma: 6,
+                },
+            }),
+        ],
+    },
+
+    module: {
+        rules: [
+            {test: /\.tsx?$/, loader: "ts-loader"},
+            {
+                test: /\.css$/,
+                use: [
+                    {loader: "to-string-loader"},
+                    {loader: "css-loader"}
+                ]
+            },
+        ]
+    },
+    plugins: [
+    ],
+    watchOptions: {}
+};
 ```
