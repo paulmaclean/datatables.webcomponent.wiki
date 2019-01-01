@@ -29,10 +29,10 @@ render() {
 ---
 
 By directly setting the properties through the dom.
-```html
-  <example-data-table></example-data-table>
-```
 
+```html
+<example-data-table></example-data-table>
+```
 ```javascript
 const dataTable = document.querySelector('example-data-table');
 
