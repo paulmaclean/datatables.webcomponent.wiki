@@ -1,3 +1,7 @@
+This package supplies a standalone-ld.js that forgoes the shadow dom encapsulation.
+
+#### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/standalone-ld.html)
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
