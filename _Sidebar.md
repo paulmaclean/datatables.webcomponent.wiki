@@ -19,7 +19,7 @@
 
 #### Methods
 * [init()](https://github.com/paulmaclean/datatables.webcomponent/wiki/init())
-* [updateData()](https://github.com/paulmaclean/datatables.webcomponent/wiki/refreshData())
+* [updateData()](https://github.com/paulmaclean/datatables.webcomponent/wiki/updateData())
 * [searchData()](https://github.com/paulmaclean/datatables.webcomponent/wiki/searchData())
 * [sortCol()](https://github.com/paulmaclean/datatables.webcomponent/wiki/sortCol())
 * [filterCol()](https://github.com/paulmaclean/datatables.webcomponent/wiki/filterCol())
