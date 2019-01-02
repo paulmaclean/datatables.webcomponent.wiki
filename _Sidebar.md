@@ -14,7 +14,7 @@
 * [standalone](https://github.com/paulmaclean/datatables.webcomponent/wiki/LightDom-Standalone)
 
 #### Recipes
-* [twig template - lightdom]()
+* [twig template - lightdom](https://github.com/paulmaclean/datatables.webcomponent/wiki/Twig-Template---LightDom-Recipe)
 
 #### Properties
 * [Introduction](https://github.com/paulmaclean/datatables.webcomponent/wiki/Properties-Introduction)
