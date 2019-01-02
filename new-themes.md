@@ -38,4 +38,4 @@ table td, table th {
 ...
 ```
 
-Like overrides, this setup requires a bundler to load css as a string. See the [overrides]() section for a sample config.
+Like overrides, this setup requires a bundler to load css as a string. See the [overrides](https://github.com/paulmaclean/datatables.webcomponent/wiki/css-overrides) section for a sample config.
