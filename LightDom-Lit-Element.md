@@ -1,7 +1,7 @@
 #### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/light-dom/light-dom.html)
 
 ```typescript
-index.ts
+//index.ts
 import {defineComponent} from "../../src";
 import DataTable from "../../src/component/DataTable";
 DataTable.renderRoot = 'light-dom';
