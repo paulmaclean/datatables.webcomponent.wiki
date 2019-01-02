@@ -7,7 +7,7 @@ Datatables.webcomponent allows for some very basic styling changes via css varia
 --gutter: 10px;
 ```
 
-#### Example:
+#### Example: [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/styling/variables/variables.html)
 ```html
 <style>
     :root {
@@ -18,5 +18,3 @@ Datatables.webcomponent allows for some very basic styling changes via css varia
 </style>
 <example-app></example-app>
 ```
-
-[See this example](https://unpkg.com/@p_mac/datatables.webcomponent/examples/styling/variables/variables.html)
