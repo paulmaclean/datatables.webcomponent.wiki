@@ -17,6 +17,7 @@
 #### Properties
 * [Introduction](https://github.com/paulmaclean/datatables.webcomponent/wiki/Properties-Introduction)
 * [data](https://github.com/paulmaclean/datatables.webcomponent/wiki/data)
+* [orderable](https://github.com/paulmaclean/datatables.webcomponent/wiki/orderable)
 * [summable](https://github.com/paulmaclean/datatables.webcomponent/wiki/summable)
 * [filterable](https://github.com/paulmaclean/datatables.webcomponent/wiki/filterable)
 * [ajax](https://github.com/paulmaclean/datatables.webcomponent/wiki/ajax)
