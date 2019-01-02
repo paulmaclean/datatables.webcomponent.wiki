@@ -4,6 +4,10 @@
 * [slotted table](https://github.com/paulmaclean/datatables.webcomponent/wiki/Slotted-Table-Usage)
 * [ajax](https://github.com/paulmaclean/datatables.webcomponent/wiki/Ajax-Table-Usage)
 
+#### Styling Examples
+* [css variables](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage)
+* [css overrides](https://github.com/paulmaclean/datatables.webcomponent/wiki/Standalone-Usage)
+* [new themes](https://github.com/paulmaclean/datatables.webcomponent/wiki/Slotted-Table-Usage)
 
 #### Properties
 * [Introduction](https://github.com/paulmaclean/datatables.webcomponent/wiki/Properties-Introduction)
