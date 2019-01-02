@@ -1,6 +1,6 @@
 datatables.webcomponent supplies a standalone script for quick usage in your applications.
 
-`https://unpkg.com/@p_mac/datatables.webcomponent/dist/datatables.webcomponent.js`
+`https://unpkg.com/@p_mac/datatables.webcomponent@0.3.1/dist/datatables.webcomponent.js`
 
 #### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/standalone.html)
 
