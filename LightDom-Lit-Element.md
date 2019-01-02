@@ -49,4 +49,4 @@ defineComponent(DataTable.componentName, DataTable, 'example');
 </html>
 ```
 
-See [lit-element usage for sample webpack config ](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage)
+See [lit-element usage](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage) for sample webpack config 
