@@ -1,4 +1,4 @@
-### `data`
+### `summable`
 #### Type: `SummableOpts`
 #### Default: 
 ```typescript
