@@ -11,7 +11,7 @@
 
 #### LightDom Examples
 * [lit-element](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage)
-* [standalone](https://github.com/paulmaclean/datatables.webcomponent/wiki/Standalone-Usage)
+* [standalone](https://github.com/paulmaclean/datatables.webcomponent/wiki/LightDom-Standalone)
 
 
 #### Properties
