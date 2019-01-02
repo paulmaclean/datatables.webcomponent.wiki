@@ -26,6 +26,7 @@ export default class App extends LitElement {
         return html`
             <example-data-table 
                 .data="${sampleData.default}"
+                .orderable="${ {column: 2, order: 'desc'} }"
                 .summable="${ {colIndexes: [2], formatter: (val, index) => { return currencyFormatter.format(val)}} }"
                 .filterable="${ {colIndexes: [5]} }"
                 .paginatable="${ {resultsPerPage: 5} }"
