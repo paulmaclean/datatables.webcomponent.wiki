@@ -1,4 +1,6 @@
-[Slotted table example](https://unpkg.com/@p_mac/datatables.webcomponent/examples/slotted-table.html)
+datatables.webcomponent will convert an inline slotted table 
+
+#### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/slotted-table.html)
 
 ```typescript
 //index.ts
