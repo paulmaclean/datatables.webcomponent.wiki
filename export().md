@@ -10,4 +10,4 @@ export(exportable: ExportableOpts): void
 
 #### Usage
 ```typescript
-dataTable.export()
+dataTable.export({'type': 'csv', 'enabled': true, 'filename': 'afilename.csv' })
