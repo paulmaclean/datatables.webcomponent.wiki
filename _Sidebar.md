@@ -11,6 +11,7 @@
 * [summable]()
 * [filterable]()
 * [ajax]()
+* [exportables]()
 
 #### Methods
 * [init()](https://github.com/paulmaclean/datatables.webcomponent/wiki/init())
