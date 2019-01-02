@@ -1,4 +1,6 @@
-[lit-element example](https://unpkg.com/@p_mac/datatables.webcomponent/examples/app/index.html)
+datatables.webcomponent can be used inside a lit-element application.
+
+#### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/app/index.html)
 
 ```typescript
 //index.ts
