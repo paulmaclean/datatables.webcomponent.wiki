@@ -10,7 +10,7 @@
 * [new themes](https://github.com/paulmaclean/datatables.webcomponent/wiki/new-themes)
 
 #### LightDom Examples
-* [lit-element](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage)
+* [lit-element](https://github.com/paulmaclean/datatables.webcomponent/wiki/LightDom-Lit-Element)
 * [standalone](https://github.com/paulmaclean/datatables.webcomponent/wiki/LightDom-Standalone)
 
 
