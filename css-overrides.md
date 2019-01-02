@@ -1,6 +1,6 @@
 You may supply the styleOverrides property a string containing css. This will be applied to the component style. datatables.webcomponent utilies [pureCSS}(https://purecss.io/) as a base framework.
 
-#### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent@0.1.6/examples/styling/overrides/overrides.html)
+#### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/styling/overrides/overrides.html)
 
 ```typescript
 
