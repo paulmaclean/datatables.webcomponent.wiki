@@ -1,6 +1,6 @@
 #### type `Function`
 
-Returns either; the current searched data, or the full dataset. 
+Returns the searched and filtered dataset
 
 #### Syntax
 
