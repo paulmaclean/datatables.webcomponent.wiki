@@ -3,6 +3,7 @@ Welcome to the datatables.webcomponent wiki!
 ## Quickstart
 
 datatables.webcomponent supplies a standalone script for quick usage in your applications.
+#### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/standalone.html)
 
 ```html
 <!DOCTYPE html>
@@ -23,6 +24,5 @@ datatables.webcomponent supplies a standalone script for quick usage in your app
 </body>
 </html>
 ```
-[See this example](https://unpkg.com/@p_mac/datatables.webcomponent/examples/standalone.html)
 
 Alternatively, you can choose to `npm install @p_mac/datatables.webcomponent --save` and take a look at the other usage options in this wiki. For frameworks, currently, only [lit-element](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage) is officially supported, but examples for react and vue are coming soon.  
