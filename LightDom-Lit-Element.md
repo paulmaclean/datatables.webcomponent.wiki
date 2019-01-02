@@ -2,8 +2,7 @@
 
 ```typescript
 //index.ts
-import {defineComponent} from "../../src";
-import DataTable from "../../src/component/DataTable";
+import {DataTable, defineComponent} from "@p_mac/datatables.webcomponent"
 DataTable.renderRoot = 'light-dom';
 
 defineComponent(DataTable.componentName, DataTable, 'example');
