@@ -1,4 +1,6 @@
-[From Ajax example](https://unpkg.com/@p_mac/datatables.webcomponent/examples/ajax-table.html)
+datatables.webcomponent can fetch data from an api endpoint.
+
+#### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/ajax-table.html)
 
 ```typescript
 //index.ts
