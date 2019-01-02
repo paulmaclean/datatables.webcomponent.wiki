@@ -5,9 +5,9 @@
 * [ajax](https://github.com/paulmaclean/datatables.webcomponent/wiki/Ajax-Table-Usage)
 
 #### Styling Examples
-* [css variables](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage)
-* [css overrides](https://github.com/paulmaclean/datatables.webcomponent/wiki/Standalone-Usage)
-* [new themes](https://github.com/paulmaclean/datatables.webcomponent/wiki/Slotted-Table-Usage)
+* [css variables](https://github.com/paulmaclean/datatables.webcomponent/wiki/css-variables)
+* [css overrides](https://github.com/paulmaclean/datatables.webcomponent/wiki/css-overrides)
+* [new themes](https://github.com/paulmaclean/datatables.webcomponent/wiki/new-themes)
 
 #### Properties
 * [Introduction](https://github.com/paulmaclean/datatables.webcomponent/wiki/Properties-Introduction)
