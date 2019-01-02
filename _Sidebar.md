@@ -36,6 +36,5 @@
 * [getTotalPages()](https://github.com/paulmaclean/datatables.webcomponent/wiki/getTotalPages())
 * [getTotalItems()](https://github.com/paulmaclean/datatables.webcomponent/wiki/getTotalItems())
 * [getActiveData()](https://github.com/paulmaclean/datatables.webcomponent/wiki/getActiveData())
-* [getExportableData()](https://github.com/paulmaclean/datatables.webcomponent/wiki/getExportableData())
 * [export()](https://github.com/paulmaclean/datatables.webcomponent/wiki/export())
 * [reset()](https://github.com/paulmaclean/datatables.webcomponent/wiki/reset())
