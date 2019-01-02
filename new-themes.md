@@ -1,4 +1,4 @@
-You can remove all the built in styling and replace it with your own theme using the theme property.
+You can remove all the built in styling and replace it with your own theme using the `theme` property.
 
 #### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/styling/theme/theme.html)
 
