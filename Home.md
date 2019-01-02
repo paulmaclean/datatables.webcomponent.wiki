@@ -30,7 +30,7 @@ Alternatively, you can choose to `npm install @p_mac/datatables.webcomponent --s
 ### Standalone Light Dom.
 This package also supplies a standalone-ld.js the forgoes the shadow dom encapsulation.
 
-#### Example [View in Browser] (https://unpkg.com/@p_mac/datatables.webcomponent/examples/standalone-ld.html)
+#### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/standalone-ld.html)
 
 ```html
 <!DOCTYPE html>
