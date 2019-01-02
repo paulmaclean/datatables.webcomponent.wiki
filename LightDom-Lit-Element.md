@@ -48,3 +48,5 @@ defineComponent(DataTable.componentName, DataTable, 'example');
 </body>
 </html>
 ```
+
+See [lit-element usage for sample webpack config ](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage)
