@@ -9,6 +9,11 @@
 * [css overrides](https://github.com/paulmaclean/datatables.webcomponent/wiki/css-overrides)
 * [new themes](https://github.com/paulmaclean/datatables.webcomponent/wiki/new-themes)
 
+#### LightDom Examples
+* [lit-element](https://github.com/paulmaclean/datatables.webcomponent/wiki/Lit-Element-Usage)
+* [standalone](https://github.com/paulmaclean/datatables.webcomponent/wiki/Standalone-Usage)
+
+
 #### Properties
 * [Introduction](https://github.com/paulmaclean/datatables.webcomponent/wiki/Properties-Introduction)
 * [data](https://github.com/paulmaclean/datatables.webcomponent/wiki/data)
