@@ -38,11 +38,10 @@ render() {
                                      return new Intl.NumberFormat('en-UD').format(val)
                                }
                             }"
-                .filterable="${ {colIndexes: [5]} }"
-                .paginatable="${ {resultsPerPage: 5} }"
                 >
             </example-data-table>`
     }
+
 ...
 const currencyFormatter = new Intl.NumberFormat('en-US', {
     style: 'currency',
