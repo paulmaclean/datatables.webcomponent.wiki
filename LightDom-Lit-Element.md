@@ -1,4 +1,4 @@
-By setting the renderRoot static property to 'light-dom' before defining the component, you can render the children into the main element, disabling the shadow dom rendering. This allows for global styles to affect the component. **Warning: The styles in the component will also "leak" out into your global scope.
+By setting the renderRoot static property to 'light-dom' before defining the component, you can render the children into the main element, disabling the shadow dom rendering. This allows for global styles to affect the component. *Warning*: The styles in the component will also "leak" out into your global scope.
 
 #### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/light-dom/light-dom.html)
 
