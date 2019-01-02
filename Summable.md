@@ -29,12 +29,15 @@ render() {
         return html`
             <example-data-table 
                 .data="${sampleData.default}"
-                .summable="${ {colIndexes: [1, 2], formatter: (val, index) => {
-                  if(index == 1) {
-                     return currencyFormatter.format(val)}} 
-                  }
-                  return new Intl.NumberFormat('en-UD').format(val)
-                 }"
+                .summable="${ {
+                                colIndexes: [1, 2], 
+                                formatter: (val, index) => {
+                                     if(index == 1) {
+                                         return currencyFormatter.format(val)}} 
+                                     } 
+                                     return new Intl.NumberFormat('en-UD').format(val)
+                               }
+                            }"
                 .filterable="${ {colIndexes: [5]} }"
                 .paginatable="${ {resultsPerPage: 5} }"
                 >
