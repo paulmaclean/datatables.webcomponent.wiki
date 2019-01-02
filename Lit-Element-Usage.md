@@ -15,60 +15,22 @@ defineComponent(App.componentName, App, 'datatables');
 ```typescript
 //App.ts
 import {LitElement, html} from "@polymer/lit-element";
-import {FilterableOpts, SummableOpts, PaginateOpts} from "@p_mac/datatables.webcomponent"
+import * as sampleData from './generated.json';
+
 export default class App extends LitElement {
-    public static componentName = "app";
+    public static componentName = 'app';
 
     render() {
-        //.data could be pulled in from an imported json file, or loaded via ajax and pre-processed
         return html`
-                <test-data-table 
-                    .data="${this.data()}"
-                    .summable="${this.summableOptions()}"
-                    .filterable="${this.filterableOptions()}"
-                    .paginatable="${this.paginatableOptions()}"
-                    >
-                </test-data-table>`
+            <example-data-table 
+                .data="${sampleData.default}"
+                .summable="${ {colIndexes: [2], formatter: (val, index) => { return currencyFormatter.format(val)}} }"
+                .filterable="${ {colIndexes: [5]} }"
+                .paginatable="${ {resultsPerPage: 5} }"
+                >
+            </example-data-table>`
     }
 
-    protected filterableOptions(): FilterableOpts {
-        return {colIndexes: [5], enabled: true}
-    }
-
-    protected summableOptions(): SummableOpts {
-        return {
-            colIndexes: [2], enabled: true, formatter: (val, index) => {
-                return currencyFormatter.format(val)
-            }
-        }
-    }
-
-    protected paginatableOptions(): PaginateOpts {
-        return {resultsPerPage: 5, enabled: true, perPageOptions: [5, 10, 15]}
-    }
-
-    protected data() {
-        return [
-            {
-                "index": 0,
-                "isActive": true,
-                "balance": 3151.58,
-                "name": "Ramos Mcdowell",
-                "gender": "male",
-                "company": "KIOSK",
-                "email": "ramosmcdowell@kiosk.com"
-            },
-            {
-                "index": 1,
-                "isActive": false,
-                "balance": 3163.37,
-                "name": "Holman Hubbard",
-                "gender": "male",
-                "company": "JOVIOLD",
-                "email": "holmanhubbard@joviold.com"
-            },
-        ]
-    }
 }
 
 const currencyFormatter = new Intl.NumberFormat('en-US', {
@@ -76,6 +38,7 @@ const currencyFormatter = new Intl.NumberFormat('en-US', {
     currency: 'USD',
     minimumFractionDigits: 2
 });
+
 ```
 
 ```html
