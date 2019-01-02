@@ -24,6 +24,7 @@ export default class Theme extends LitElement {
 ```
 
 ```css
+//theme.css
 table {
     border: 1px solid #1C6EA4;
     background-color: #EEEEEE;
