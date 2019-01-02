@@ -40,3 +40,7 @@ table td, table th {
 ```
 
 Like overrides, this setup requires a bundler to load css as a string. See the [overrides](https://github.com/paulmaclean/datatables.webcomponent/wiki/css-overrides) section for a sample config.
+
+### Removing all styles.
+
+You can remove all styles by setting the `theme` property to a blank string. It would then be up to the author to set the styles. Along with pureCSS, the default css includes a few [overrides](https://unpkg.com/@p_mac/datatables.webcomponent/src/component/style.css)
