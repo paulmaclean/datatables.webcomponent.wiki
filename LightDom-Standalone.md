@@ -1,6 +1,6 @@
 This package supplies a standalone-ld.js that forgoes the shadow dom encapsulation.
 
-`https://unpkg.com/@p_mac/datatables.webcomponent@0.3.1/dist/datatables.webcomponent-ld.js`
+`https://unpkg.com/@p_mac/datatables.webcomponent/dist/datatables.webcomponent-ld.js`
 
 #### Example [View in Browser](https://unpkg.com/@p_mac/datatables.webcomponent/examples/standalone-ld.html)
 
