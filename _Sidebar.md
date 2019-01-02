@@ -10,7 +10,6 @@
 * [data](https://github.com/paulmaclean/datatables.webcomponent/wiki/data)
 * [summable]()
 * [filterable]()
-* [exportables]()
 * [ajax]()
 
 #### Methods
